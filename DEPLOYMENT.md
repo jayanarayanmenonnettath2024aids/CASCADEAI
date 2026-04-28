@@ -19,7 +19,7 @@ Required env vars:
 Render start command:
 
 ```bash
-uvicorn app.main:app --host 0.0.0.0 --port $PORT
+python -m uvicorn app.main:app --host 0.0.0.0 --port $PORT
 ```
 
 ## Frontend deployment on Vercel
@@ -47,7 +47,7 @@ npm run start
 Backend:
 
 ```bash
-uvicorn app.main:app --host 0.0.0.0 --port 8000
+python -m uvicorn app.main:app --host 0.0.0.0 --port 8000
 ```
 
 Frontend:
