@@ -1,0 +1,8 @@
+{
+  "event_id": "11111111-2222-3333-4444-555555555555",
+  "type": "berth_delay",
+  "location": "JNPT Terminal 4",
+  "delay_hours": 6.5,
+  "timestamp": "2026-04-28T12:00:00Z",
+  "severity": "HIGH"
+}

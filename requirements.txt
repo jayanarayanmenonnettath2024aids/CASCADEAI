@@ -1,0 +1,8 @@
+fastapi==0.95.2
+uvicorn[standard]==0.22.0
+httpx==0.24.0
+aiofiles==23.1.0
+python-dotenv==1.0.0
+google-cloud-pubsub==2.37.0
+google-cloud-bigquery==3.34.0
+google-cloud-aiplatform==1.91.0

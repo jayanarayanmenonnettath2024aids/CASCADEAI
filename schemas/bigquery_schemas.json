@@ -1,0 +1,35 @@
+{
+  "disruption_events": [
+    {"name": "event_id", "type": "STRING", "mode": "REQUIRED"},
+    {"name": "type", "type": "STRING", "mode": "REQUIRED"},
+    {"name": "location", "type": "STRING", "mode": "NULLABLE"},
+    {"name": "delay_hours", "type": "FLOAT", "mode": "NULLABLE"},
+    {"name": "delay_mismatch_hours", "type": "FLOAT", "mode": "NULLABLE"},
+    {"name": "timestamp", "type": "TIMESTAMP", "mode": "REQUIRED"},
+    {"name": "severity", "type": "STRING", "mode": "NULLABLE"},
+    {"name": "confidence", "type": "FLOAT", "mode": "NULLABLE"},
+    {"name": "sources", "type": "JSON", "mode": "NULLABLE"},
+    {"name": "affected_entities", "type": "INTEGER", "mode": "NULLABLE"},
+    {"name": "estimated_loss", "type": "INTEGER", "mode": "NULLABLE"},
+    {"name": "latency_ms", "type": "INTEGER", "mode": "NULLABLE"},
+    {"name": "dependency_graph", "type": "JSON", "mode": "NULLABLE"},
+    {"name": "cascade_metrics", "type": "JSON", "mode": "NULLABLE"},
+    {"name": "recommendations", "type": "JSON", "mode": "NULLABLE"},
+    {"name": "alerts", "type": "JSON", "mode": "NULLABLE"},
+    {"name": "delivery_targets", "type": "JSON", "mode": "NULLABLE"},
+    {"name": "pattern_signature", "type": "STRING", "mode": "NULLABLE"},
+    {"name": "pipeline_trace", "type": "JSON", "mode": "NULLABLE"}
+  ],
+  "historical_patterns": [
+    {"name": "pattern_id", "type": "STRING", "mode": "REQUIRED"},
+    {"name": "pattern_signature", "type": "STRING", "mode": "REQUIRED"},
+    {"name": "location", "type": "STRING", "mode": "REQUIRED"},
+    {"name": "event_type", "type": "STRING", "mode": "REQUIRED"},
+    {"name": "avg_delay_hours", "type": "FLOAT", "mode": "NULLABLE"},
+    {"name": "delay_mismatch_hours", "type": "FLOAT", "mode": "NULLABLE"},
+    {"name": "sample_count", "type": "INTEGER", "mode": "NULLABLE"},
+    {"name": "severity", "type": "STRING", "mode": "NULLABLE"},
+    {"name": "estimated_loss", "type": "INTEGER", "mode": "NULLABLE"},
+    {"name": "last_seen", "type": "TIMESTAMP", "mode": "NULLABLE"}
+  ]
+}

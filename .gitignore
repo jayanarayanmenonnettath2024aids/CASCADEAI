@@ -1,0 +1,16 @@
+venv/
+frontend/.next/
+frontend/node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.env.local
+.env.*.local
+.DS_Store
+Thumbs.db
+data/*.jsonl
+data/*.json
+!data/.gitkeep
+*.log
